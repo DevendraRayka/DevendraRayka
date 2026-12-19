@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Devendra Rayka
 
-<!--
-**DevendraRayka/DevendraRayka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst based in Ahmedabad, India. BBA graduate and certified in Data Analytics from Tutedude (November 2026).
 
-Here are some ideas to get you started:
+## Skills
+Excel | SQL | Python | Power BI | pandas | NumPy | Plotly | matplotlib
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **Superstore Sales Analysis** - Cleaned and analysed sales data in Python, built charts and an interactive Power BI dashboard
+- **Healthcare Patient Risk Model** - SQL joins across patient, diagnosis, lab and outcome data, Python risk model to flag high-risk patients
+- **Tutedude SQL Assignments** - 11 SQL assignments covering joins, group by, subqueries, views and date/string functions
+
+## About me
+Along with data analytics, I have worked as a football coach at Bhaichung Bhutia Football Schools for five years. Communication, leadership and team management are skills I use every day.
+
+I am looking for an entry-level Data Analyst or Business Analyst role in Ahmedabad or remote.
+
+LinkedIn: linkedin.com/in/devendra-rayka-b1450a451
